@@ -1,6 +1,6 @@
 # Galeri gaya Code Cinema
 
-Pratinjau satu frame dari film demo setiap gaya, dikelompokkan per kategori. Klik gambar untuk membuka `STYLE.md` gaya itu. Untuk membuat film, sebut nama gayanya ke Claude, misalnya: *"Buat film 45 detik gaya Watercolor Brush tentang …"*.
+Satu skenario pendek, *"Dari Kebun ke Cangkir"* (perjalanan secangkir kopi dari kebun sampai diseduh), digambar dengan setiap gaya supaya Anda bisa membandingkannya pada cerita yang sama. Setiap pratinjau adalah adegan kuncinya: kopi yang baru diseduh, uapnya naik dari cangkir. Gaya dikelompokkan per kategori. Klik gambar untuk membuka `STYLE.md` gaya itu. Untuk membuat film, sebut nama gayanya ke Claude, misalnya: *"Buat film 45 detik gaya Watercolor Brush tentang …"*.
 
 Gaya bertanda ✦ menggambar karakternya dengan generator gambar yang Anda sediakan. Daftar berbentuk tabel ada di [styles/README.md](styles/README.md).
 
@@ -286,4 +286,4 @@ Gaya bertanda ✦ menggambar karakternya dengan generator gambar yang Anda sedia
 </tr>
 </table>
 
-<sub>Still demo berlisensi CC BY 4.0; lihat [LICENSE](LICENSE). Pratinjau Mascot Screencast adalah style frame orisinal (maskot piksel dan aplikasi fiktif), karena gaya ini tidak disertai film demo.</sub>
+<sub>Pratinjau dibuat dengan kode dan berlisensi CC BY 4.0; lihat [LICENSE](LICENSE). Beberapa pratinjau memakai foto berlisensi bebas dari pihak lain; sumber dan lisensinya ada di [docs/galeri/CREDITS.md](docs/galeri/CREDITS.md). Gaya bertanda ✦ ditampilkan tanpa tokoh, karena tokohnya digambar dengan generator gambar milik Anda.</sub>
